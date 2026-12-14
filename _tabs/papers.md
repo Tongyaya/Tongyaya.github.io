@@ -4,7 +4,7 @@ icon: fas fa-scroll
 order: 1
 ---
 <<<<<<< HEAD
-- **Xuetong Li**† Shuyuan Wu*†, Bin Du, and Hansheng Wang (2026). "Decentralized EM Algorithm for Gaussian Mixtures under Data Heterogeneity and Partial Labeling", _Biometrics_, accepted.
+- **Xuetong Li**†, Shuyuan Wu*†, Bin Du, and Hansheng Wang (2026). "Decentralized EM Algorithm for Gaussian Mixtures under Data Heterogeneity and Partial Labeling", _Biometrics_, accepted.
 - **Xuetong Li**, Danyang Huang*, and Hansheng Wang (2025). "Pairwise Maximum Likelihood for Multi-Class Logistic Regression Model with Multiple Rare Classes", _In Forty-second International Conference on Machine Learning_. [[pdf]](https://openreview.net/pdf?id=9Kywz2fO26)
 - **Xuetong Li**, Jing Zhou*, and Hansheng Wang (2024). "Gaussian Mixture Models with Rare Events", _Journal of Machine Learning Research_, 25(252): 1-40. [[pdf]](http://www.jmlr.org/papers/v25/23-1245.html)
 =======
