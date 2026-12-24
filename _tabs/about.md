@@ -13,6 +13,11 @@ I work in School of Statistics and Mathematics at Xi'an Jiaotong University. I o
 Rare Events Data Analysis, Network Data Analysis, Distributed Computing 
 
 
+**科研资助**　国家自然科学基金青年科学基金项目（C类）、中国博士后科学基金面上资助、西安交通大学基本科研业务费。
+
+**学术兼职**　中国运筹学会数据科学与运筹智能分会理事。
+
+
 ## Teaching Assistant Experience        
 
 - Deep Learning and Artificial Intelligence, Prof. Hansheng Wang, Feb 2022 - Apr 2022
@@ -25,6 +30,8 @@ Rare Events Data Analysis, Network Data Analysis, Distributed Computing
 
 ## Awards
 
+- 所在教学团队承担的《高等概率论》获评2026年西安交通大学研究生精品课程。
+- **2025 FinTechathon 深圳国际金融科技大赛优秀指导教师奖。**
 - Lingrui Scholarship 2024
 - Merit Student of Peking University, CIB Scholarship 2023
 - Outstanding Graduate Student of Xiamen University 2020

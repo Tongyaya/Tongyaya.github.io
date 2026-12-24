@@ -28,7 +28,7 @@ order: 1
 
 - **Xuetong Li**, Yuxiang Lin, Wencong Zhang, and Xiaodong Yan<sup>\*</sup>. “Transfer Learning for High-Dimensional Logistic Regression with Rare Events.” *Working paper*.
 
-- Hong Chang, **Xuetong Li**<sup>\*</sup>, Ke Xu, and Hansheng Wang. “A Grouped Gaussian Mixture Model with a Large Number of Classes.” *Working paper*.
+- Hong Chang, **Xuetong Li**<sup>\*</sup>, Ke Xu, and Hansheng Wang. “A Grouped Gaussian Mixture Model with a Large Number of Classes.” *Major revision* at **Statistics and Computing**.
 
 - **Xuetong Li**, Yuan Gao<sup>\*</sup>, and Hansheng Wang. “Multiple Instance Learning with Multi-Labels.” *Manuscript*.
 
