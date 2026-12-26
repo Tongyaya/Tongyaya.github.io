@@ -13,10 +13,7 @@ order: 2
   <ul class="xl-timeline xl-courses">
     <li>
       <h4><span class="xl-zh">本科生课程</span><span class="xl-en">Undergraduate Courses</span></h4>
-      <div>
-        <p class="xl-class"><span class="xl-zh">概率论基础</span><span class="xl-en">Foundations of Probability Theory</span></p>
-        <p class="xl-class"><span class="xl-zh">数学分析</span><span class="xl-en">Mathematical Analysis</span></p>
-      </div>
+      <p class="xl-class"><span class="xl-zh">概率论基础、数学分析</span><span class="xl-en">Foundations of Probability Theory, <span class="keep">Mathematical Analysis</span></span></p>
     </li>
     <li>
       <h4><span class="xl-zh">研究生课程</span><span class="xl-en">Graduate Courses</span></h4>

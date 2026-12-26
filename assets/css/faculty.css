@@ -189,7 +189,6 @@ sup { font-size: .74em; line-height: 0; }
 .xl-timeline li { grid-template-columns: 96px minmax(0, 1fr); gap: 20px; }
 .xl-courses h4 { margin: 0; color: var(--accent); font-size: 14px; font-weight: 500; }
 .xl-class { color: var(--ink); font-size: 17px; font-weight: 500; }
-.xl-class + .xl-class { margin-top: 8px; }
 @media (min-width: 556px) {
   [data-lang="en"] .xl-timeline li { grid-template-columns: 124px minmax(0, 1fr); }
   [data-lang="en"] .xl-courses li { grid-template-columns: 156px minmax(0, 1fr); }
@@ -207,6 +206,7 @@ sup { font-size: .74em; line-height: 0; }
   .mast { min-height: 60px; }
   .mast nav { gap: 2.8vw; }
   [data-lang="en"] .activities section { grid-template-columns: 1fr; gap: 4px; }
+  [data-lang="en"] .xl-courses li { grid-template-columns: 1fr; gap: 5px; }
 }
 @media (min-width: 721px) and (max-width: 860px), (max-width: 540px) {
   .field { display: block; color: var(--muted); font-size: 14px; }
@@ -270,6 +270,10 @@ sup { font-size: .74em; line-height: 0; }
   .xl-timeline li { grid-template-columns: 69px minmax(0, 1fr); gap: 13px; }
   .xl-courses li { grid-template-columns: 1fr; gap: 5px; }
   .xl-class { font-size: 16px; }
+  [data-lang="en"] .xl-class { font-size: clamp(12px, 3.5vw, 16px); font-weight: 400; }
+}
+@media (max-width: 345px) {
+  [data-lang="en"] .xl-class { letter-spacing: -.03em; }
 }
 @media (pointer: coarse) {
   .show-all, .links a { min-height: 44px; }
