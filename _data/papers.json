@@ -128,6 +128,17 @@
   ],
   "working": [
     {
+      "title": "A Grouped Gaussian Mixture Model with a Large Number of Classes",
+      "authors": "Hong Chang, Xuetong Li*, Ke Xu, and Hansheng Wang",
+      "status": "Major revision",
+      "journal": "Statistics and Computing"
+    },
+    {
+      "title": "Efficient Estimation and Selective Annotation for Multi-Instance Multi-Label Learning with Rare Positive Instances",
+      "authors": "Xuetong Li, Yuan Gao*, and Hansheng Wang",
+      "status": "Manuscript"
+    },
+    {
       "title": "Multiclass Crowdsourced Learning with Latent Annotator Group",
       "authors": "Hong Chang, Xuetong Li*, and Hansheng Wang",
       "status": "Working paper"
@@ -136,17 +147,6 @@
       "title": "Transfer Learning for High-Dimensional Logistic Regression with Rare Events",
       "authors": "Xuetong Li, Yuxiang Lin, Wencong Zhang, and Xiaodong Yan*",
       "status": "Working paper"
-    },
-    {
-      "title": "A Grouped Gaussian Mixture Model with a Large Number of Classes",
-      "authors": "Hong Chang, Xuetong Li*, Ke Xu, and Hansheng Wang",
-      "status": "Major revision",
-      "journal": "Statistics and Computing"
-    },
-    {
-      "title": "Multiple Instance Learning with Multi-Labels",
-      "authors": "Xuetong Li, Yuan Gao*, and Hansheng Wang",
-      "status": "Manuscript"
     }
   ]
 }
