@@ -188,10 +188,13 @@ sup { font-size: .74em; line-height: 0; }
 .teaching h3, .collection-title { color: var(--accent); margin-top: 26px; padding-bottom: 9px; border-bottom: 1px solid var(--line); font-size: 17px; }
 .teaching li { padding-block: 14px; border-bottom: 1px solid var(--hairline); }
 .xl-timeline li { grid-template-columns: 96px minmax(0, 1fr); gap: 20px; }
-.xl-role { color: var(--muted); font-size: 14px; }
+.xl-courses h4 { margin: 0; color: var(--accent); font-size: 14px; font-weight: 500; }
+.xl-role { color: var(--muted); font-size: 14px; font-weight: 400; white-space: nowrap; }
 .xl-class { color: var(--ink); font-size: 17px; font-weight: 500; }
+.xl-class + .xl-class { margin-top: 8px; }
 @media (min-width: 556px) {
   [data-lang="en"] .xl-timeline li { grid-template-columns: 124px minmax(0, 1fr); }
+  [data-lang="en"] .xl-courses li { grid-template-columns: 156px minmax(0, 1fr); }
 }
 
 @media (min-width: 1140px) {
@@ -270,6 +273,7 @@ sup { font-size: .74em; line-height: 0; }
   .publication time { display: block; margin-bottom: 4px; }
   .publication h3 { font-size: 18px; }
   .xl-timeline li { grid-template-columns: 69px minmax(0, 1fr); gap: 13px; }
+  .xl-courses li { grid-template-columns: 1fr; gap: 5px; }
   .xl-class { font-size: 16px; }
   .xl-role { font-size: 13.5px; }
 }

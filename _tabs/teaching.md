@@ -11,8 +11,17 @@ order: 2
   <h2><span class="xl-zh">教学与荣誉</span><span class="xl-en">Teaching &amp; Honors</span></h2>
   <h3><span class="xl-zh">课程教学</span><span class="xl-en">Courses</span></h3>
   <ul class="xl-timeline xl-courses">
-    <li><span class="xl-role"><span class="xl-zh">主讲教师</span><span class="xl-en">Instructor</span></span><span class="xl-class"><span class="xl-zh">概率论基础</span><span class="xl-en">Foundations of Probability Theory</span></span></li>
-    <li><span class="xl-role"><span class="xl-zh">辅导教师</span><span class="xl-en">Tutorial Instructor</span></span><span class="xl-class"><span class="xl-zh">数学分析</span><span class="xl-en">Mathematical Analysis</span></span></li>
+    <li>
+      <h4><span class="xl-zh">本科生课程</span><span class="xl-en">Undergraduate Courses</span></h4>
+      <div>
+        <p class="xl-class"><span class="xl-zh">概率论基础<span class="xl-role">（主讲教师）</span></span><span class="xl-en">Foundations of Probability Theory <span class="xl-role">(Instructor)</span></span></p>
+        <p class="xl-class"><span class="xl-zh">数学分析<span class="xl-role">（辅导教师）</span></span><span class="xl-en">Mathematical Analysis <span class="xl-role">(Tutorial Instructor)</span></span></p>
+      </div>
+    </li>
+    <li>
+      <h4><span class="xl-zh">研究生课程</span><span class="xl-en">Graduate Courses</span></h4>
+      <p class="xl-class"><span class="xl-zh">数学英语实践课</span><span class="xl-en">Practical English for Mathematics</span></p>
+    </li>
   </ul>
   <h3><span class="xl-zh">教学荣誉</span><span class="xl-en">Teaching Honors</span></h3>
   <ul class="xl-timeline">
