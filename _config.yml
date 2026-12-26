@@ -16,14 +16,14 @@ timezone: Asia/Shanghai
 
 title: 李雪曈 # the main title
 
-tagline: YOLO：You Only Live Once # it will display as the sub-title
+tagline: 西安交通大学数学与统计学院 · 统计系助理教授
 
 description: >- # used by seo meta and the atom feed
-  A minimal, responsive and feature-rich Jekyll theme for technical writing.
+  李雪曈，西安交通大学数学与统计学院统计系助理教授。研究方向包括非均衡数据分析、弱监督学习和分布式计算。
 
 # Fill in the protocol & hostname for your site.
 # e.g. 'https://username.github.io', note that it does not end with a '/'.
-url: ""
+url: "https://tongyaya.github.io"
 
 github:
   username: Tongyaya # change to your github username
@@ -35,7 +35,7 @@ social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: 李雪曈
-  email: 2001110929@stu.pku.edu.cn # change to your email address
+  email: xtong_li@xjtu.edu.cn
   links:
     # The first element serves as the copyright owner's link
     # - https://twitter.com/username # change to your twitter homepage
@@ -136,7 +136,7 @@ assets:
 pwa:
   enabled: true # the option for PWA feature (installable)
   cache:
-    enabled: true # the option for PWA offline cache
+    enabled: false # Let returning readers receive the new profile at the existing URLs.
     # Paths defined here will be excluded from the PWA cache.
     # Usually its value is the `baseurl` of another website that
     # shares the same domain name as the current website.

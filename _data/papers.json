@@ -1,0 +1,152 @@
+{
+  "published": [
+    {
+      "title": "Decentralized EM Algorithm for Gaussian Mixtures under Data Heterogeneity and Partial Labeling",
+      "authors": "Xuetong Li†, Shuyuan Wu†*, Bin Du, and Hansheng Wang",
+      "year": "2026",
+      "journal": "Biometrics",
+      "details": "82(2), ujag092",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1093/biomtc/ujag092"
+        }
+      ],
+      "selected": true
+    },
+    {
+      "title": "Detecting Breast Carcinoma Metastasis on Whole-Slide Images by Partially Subsampled Multiple Instance Learning",
+      "authors": "Baichen Yu, Xuetong Li*, Jing Zhou, and Hansheng Wang",
+      "year": "2026",
+      "journal": "The Annals of Applied Statistics",
+      "details": "20(3), 2299–2320",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1214/26-AOAS2189"
+        },
+        {
+          "label": "PDF",
+          "url": "https://jamesyu420.github.io/files/AOAS2189.pdf"
+        }
+      ],
+      "selected": true
+    },
+    {
+      "title": "A Gaussian Mixture Model for Multiple Instance Learning With Both Bag- and Instance-Level Features",
+      "authors": "Guoji Wang, Xuetong Li, Chunjie Wang, Xinyuan Song*, and Hansheng Wang",
+      "year": "2026",
+      "journal": "Stat",
+      "details": "15(4), e70180",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1002/sta4.70180"
+        },
+        {
+          "label": "PDF",
+          "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/sta4.70180"
+        }
+      ]
+    },
+    {
+      "title": "Pairwise Maximum Likelihood for Multi-Class Logistic Regression Model with Multiple Rare Classes",
+      "authors": "Xuetong Li, Danyang Huang*, and Hansheng Wang",
+      "year": "2025",
+      "journal": "Proceedings of the 42nd International Conference on Machine Learning",
+      "details": "PMLR 267, 34725–34741",
+      "links": [
+        {
+          "label": "PMLR",
+          "url": "https://proceedings.mlr.press/v267/li25ag.html"
+        },
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=9Kywz2fO26"
+        }
+      ],
+      "selected": true,
+      "short_journal": "ICML"
+    },
+    {
+      "title": "Gaussian Mixture Models with Rare Events",
+      "authors": "Xuetong Li, Jing Zhou*, and Hansheng Wang",
+      "year": "2024",
+      "journal": "Journal of Machine Learning Research",
+      "details": "25(252), 1–40",
+      "links": [
+        {
+          "label": "JMLR",
+          "url": "https://www.jmlr.org/papers/v25/23-1245.html"
+        },
+        {
+          "label": "PDF",
+          "url": "https://www.jmlr.org/papers/volume25/23-1245/23-1245.pdf"
+        }
+      ],
+      "selected": true
+    },
+    {
+      "title": "Distributed Logistic Regression for Massive Data with Rare Events",
+      "authors": "Xuetong Li, Xuening Zhu*, and Hansheng Wang",
+      "year": "2024",
+      "journal": "Statistica Sinica",
+      "details": "34(4), 2277–2300",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.5705/ss.202022.0242"
+        }
+      ]
+    },
+    {
+      "title": "A Selective Review on Statistical Methods for Massive Data Computation: Distributed Computing, Subsampling, and Minibatch Techniques",
+      "authors": "Xuetong Li, Yuan Gao*, Hong Chang, Danyang Huang, Yingying Ma, Rui Pan, Haobo Qi, Feifei Wang, Shuyuan Wu, Ke Xu, Jing Zhou, Xuening Zhu, Yingqiu Zhu, and Hansheng Wang",
+      "year": "2024",
+      "journal": "Statistical Theory and Related Fields",
+      "details": "8(3), 163–185",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1080/24754269.2024.2343151"
+        }
+      ]
+    },
+    {
+      "title": "Subnetwork Estimation for Spatial Autoregressive Models in Large-Scale Networks",
+      "authors": "Xuetong Li, Feifei Wang*, Wei Lan, and Hansheng Wang",
+      "year": "2023",
+      "journal": "Electronic Journal of Statistics",
+      "details": "17(1), 1768–1805",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1214/23-EJS2139"
+        }
+      ]
+    }
+  ],
+  "working": [
+    {
+      "title": "Multiclass Crowdsourced Learning with Latent Annotator Group",
+      "authors": "Hong Chang, Xuetong Li*, and Hansheng Wang",
+      "status": "Working paper"
+    },
+    {
+      "title": "Transfer Learning for High-Dimensional Logistic Regression with Rare Events",
+      "authors": "Xuetong Li, Yuxiang Lin, Wencong Zhang, and Xiaodong Yan*",
+      "status": "Working paper"
+    },
+    {
+      "title": "A Grouped Gaussian Mixture Model with a Large Number of Classes",
+      "authors": "Hong Chang, Xuetong Li*, Ke Xu, and Hansheng Wang",
+      "status": "Major revision",
+      "journal": "Statistics and Computing"
+    },
+    {
+      "title": "Multiple Instance Learning with Multi-Labels",
+      "authors": "Xuetong Li, Yuan Gao*, and Hansheng Wang",
+      "status": "Manuscript"
+    }
+  ]
+}

@@ -1,7 +1,62 @@
 ---
-layout: default
-refactor: true
 ---
-<script type="text/javascript">
-    window.location.href = '{{ site.baseurl }}about/';
-</script>
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>李雪曈 · {{ page.title | escape }} | 西安交通大学</title>
+    <meta name="description" content="{{ site.description | escape }}">
+    {% assign canonical_path = page.url %}
+    {% if page.view == 'home' %}{% assign canonical_path = '/' %}{% endif %}
+    <link rel="canonical" href="{{ canonical_path | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/faculty.css' | relative_url }}">
+    <script src="{{ '/assets/js/faculty.js' | relative_url }}"></script>
+  </head>
+  <body data-title-en="{{ page.title_en | escape }}">
+    {% include faculty-icons.html %}
+    <div id="sky" class="edition">
+      <div class="leaf">
+        <header class="mast">
+          <nav aria-label="主页导航">
+            {% assign faculty_tabs = site.tabs | sort: 'order' %}
+            {% for tab in faculty_tabs %}
+              {% if tab.view and tab.published != false %}
+                <a data-page="{{ tab.view }}" href="{{ tab.url | relative_url }}"{% if tab.view == page.view %} aria-current="page"{% endif %}>
+                  <span class="xl-zh">{{ tab.title | escape }}</span><span class="xl-en">{{ tab.title_en | escape }}</span>
+                </a>
+              {% endif %}
+            {% endfor %}
+          </nav>
+          <button class="language" type="button" hidden>
+            <svg class="xl-ico" aria-hidden="true"><use href="#xl-globe"/></svg>
+            <span class="xl-zh" lang="en">English</span><span class="xl-en" lang="zh-CN">中文</span>
+          </button>
+        </header>
+        <aside class="portrait-zone">
+          <div class="portrait">
+            <span class="portrait-crop">
+              <img src="{{ site.avatar | relative_url }}" alt="李雪曈 Xuetong Li" width="1856" height="2588">
+            </span>
+          </div>
+          <div class="identity">
+            <h1><span class="surname" lang="zh-CN">李雪曈</span><span class="signature" lang="en">Xuetong Li</span></h1>
+            <div class="post">
+              <span class="rank"><span class="xl-zh">统计系助理教授</span><span class="xl-en">Assistant Professor of Statistics</span></span>
+              <span class="xl-zh">西安交通大学数学与统计学院</span>
+              <span class="xl-en">School of Mathematics and Statistics<span class="unit">Xi’an Jiaotong University</span></span>
+            </div>
+          </div>
+          <div class="xl-contact">
+            <a href="mailto:{{ site.social.email }}"><svg class="xl-ico" aria-hidden="true"><use href="#xl-mail"/></svg>{{ site.social.email }}</a>
+            <span class="xl-office"><svg class="xl-ico" aria-hidden="true"><use href="#xl-place"/></svg><span class="xl-zh">数学楼 228 室</span><span class="xl-en">Room 228, Mathematics Building</span></span>
+            <a href="https://github.com/{{ site.github.username }}" target="_blank" rel="noopener noreferrer"><svg class="xl-ico" aria-hidden="true"><use href="#xl-branch"/></svg>GitHub</a>
+          </div>
+        </aside>
+        <main class="reading">
+          {{ content }}
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

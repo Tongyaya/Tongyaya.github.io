@@ -1,0 +1,77 @@
+<div class="home" data-leaf="home">
+  <section class="interest">
+    <h2><span class="xl-zh">研究方向</span><span class="xl-en">Research interests</span></h2>
+    <p class="xl-zh">主要研究弱信息场景下的统计理论与方法，重点关注非均衡数据分析和弱监督学习，同时开展<span class="keep">分布式计算研究。</span></p>
+    <p class="xl-en">I study statistical theory and methods for settings where information is limited, with a focus on imbalanced data and weakly supervised learning. I also work on distributed statistical computing.</p>
+  </section>
+  <section class="education">
+    <h2><span class="xl-zh">工作与教育经历</span><span class="xl-en">Academic Appointments and Education</span></h2>
+    <ol class="milestones">
+      <li>
+        <span class="years">2025–<span class="xl-zh">至今</span><span class="xl-en">Present</span></span>
+        <div>
+          <p class="xl-zh">西安交通大学数学与统计学院<span class="field">助理教授</span></p>
+          <p class="xl-en">Assistant Professor, School of Mathematics and Statistics, Xi’an Jiaotong University</p>
+          <p class="note"><span class="xl-zh">入选校“青秀计划”</span><span class="xl-en">Selected for Xi’an Jiaotong University’s Qingxiu Program</span></p>
+        </div>
+      </li>
+      <li>
+        <span class="years">2020–2025</span>
+        <div>
+          <p class="xl-zh">北京大学光华管理学院<span class="field">经济学博士（统计学专业）</span></p>
+          <p class="xl-en">PhD in Economics (Statistics), Guanghua School of Management, Peking University</p>
+          <p class="note"><span class="xl-zh">师从王汉生教授</span><span class="xl-en">Advisor · Prof. Hansheng Wang</span></p>
+        </div>
+      </li>
+      <li>
+        <span class="years">2016–2020</span>
+        <div>
+          <p class="xl-zh">厦门大学经济学院<span class="field">统计学学士</span></p>
+          <p class="xl-en">Bachelor’s degree in Statistics, School of Economics, Xiamen University</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+  <div class="activities">
+    <section class="support">
+      <h2><span class="xl-zh">科研资助</span><span class="xl-en">Research funding</span></h2>
+      <ul class="xl-zh">
+        <li>国家自然科学基金青年科学基金项目（C类）</li>
+        <li>中国博士后科学基金面上资助</li>
+        <li>中央高校基本科研业务费</li>
+      </ul>
+      <ul class="xl-en">
+        <li>Young Scientists Fund (Category C), National Natural Science Foundation of China</li>
+        <li>General Program, China Postdoctoral Science Foundation</li>
+        <li>Fundamental Research Funds for the Central Universities</li>
+      </ul>
+    </section>
+    <section class="service">
+      <h2><span class="xl-zh">学术任职</span><span class="xl-en">Academic service</span></h2>
+      <p class="xl-zh">中国运筹学会数据科学与运筹智能分会理事。</p>
+      <p class="xl-en">Council Member, Data Science and Operational Intelligence Branch, Operations Research Society of China.</p>
+    </section>
+  </div>
+  <section class="highlights">
+    <div class="headrow">
+      <h2><span class="xl-zh">代表性论文</span><span class="xl-en">Selected papers</span></h2>
+      <a class="show-all" data-page="research" href="{{ '/papers/' | relative_url }}">
+        <span class="xl-zh">全部论文</span><span class="xl-en">All papers</span>
+        <svg class="xl-ico" aria-hidden="true"><use href="#xl-arrow"/></svg>
+      </a>
+    </div>
+    <div class="picks" lang="en">
+      {% for paper in site.data.papers.published %}
+      {% if paper.selected %}
+      <details class="pick">
+        <summary>
+          <span class="pick-title">{{ paper.title | escape }}</span>
+          <span class="pick-meta"><time>{{ paper.year }}</time> · <em>{{ paper.short_journal | default: paper.journal | escape }}</em></span>
+        </summary>
+        <div class="paper-extra">{% include faculty-authors.html %}{% include faculty-links.html %}</div>
+      </details>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+</div>

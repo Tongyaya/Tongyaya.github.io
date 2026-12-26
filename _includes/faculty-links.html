@@ -1,0 +1,7 @@
+{% if paper.links %}
+<span class="links">
+  {% for link in paper.links %}
+  <a href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ link.label | escape }} · {{ paper.title | escape }}">{{ link.label | escape }}<svg class="xl-ico" aria-hidden="true"><use href="#xl-out"/></svg></a>
+  {% endfor %}
+</span>
+{% endif %}
