@@ -14,8 +14,8 @@ order: 2
     <li>
       <h4><span class="xl-zh">本科生课程</span><span class="xl-en">Undergraduate Courses</span></h4>
       <div>
-        <p class="xl-class"><span class="xl-zh">概率论基础<span class="xl-role">（主讲教师）</span></span><span class="xl-en">Foundations of Probability Theory <span class="xl-role">(Instructor)</span></span></p>
-        <p class="xl-class"><span class="xl-zh">数学分析<span class="xl-role">（辅导教师）</span></span><span class="xl-en">Mathematical Analysis <span class="xl-role">(Tutorial Instructor)</span></span></p>
+        <p class="xl-class"><span class="xl-zh">概率论基础</span><span class="xl-en">Foundations of Probability Theory</span></p>
+        <p class="xl-class"><span class="xl-zh">数学分析</span><span class="xl-en">Mathematical Analysis</span></p>
       </div>
     </li>
     <li>
@@ -25,8 +25,8 @@ order: 2
   </ul>
   <h3><span class="xl-zh">教学荣誉</span><span class="xl-en">Teaching Honors</span></h3>
   <ul class="xl-timeline">
-    <li><span class="xl-year">2026</span><span class="xl-zh">所在教学团队承担的《高等概率论》获评西安交通大学研究生精品课程。</span><span class="xl-en">Xi’an Jiaotong University recognized Advanced Probability Theory, taught by our team, as a graduate course of excellence.</span></li>
-    <li><span class="xl-year">2025</span><span class="xl-zh">FinTechathon 深圳国际金融科技大赛优秀指导教师奖。</span><span class="xl-en">Outstanding Faculty Advisor Award, FinTechathon Shenzhen International FinTech Competition.</span></li>
+    <li><span class="xl-year">2026</span><span class="xl-zh">所在教学团队承担的《高等概率论》获评西安交通大学研究生精品课程</span><span class="xl-en">Xi’an Jiaotong University recognized Advanced Probability Theory, taught by our team, as a graduate course of excellence</span></li>
+    <li><span class="xl-year">2025</span><span class="xl-zh">FinTechathon 深圳国际金融科技大赛优秀指导教师奖</span><span class="xl-en">Outstanding Faculty Advisor Award, FinTechathon Shenzhen International FinTech Competition</span></li>
   </ul>
   <h3><span class="xl-zh">科研荣誉</span><span class="xl-en">Research Honors</span></h3>
   <ul class="research-honors">

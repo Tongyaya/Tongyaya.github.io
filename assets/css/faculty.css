@@ -132,10 +132,9 @@ h2, h3 { color: var(--ink); font-size: 18px; font-weight: 600; line-height: 1.45
 .activities { display: grid; gap: 9px; padding-block: 17px; border-block: 1px solid var(--line); }
 .activities h2 { font-size: 15px; color: var(--accent); }
 [data-lang="en"] .activities section { grid-template-columns: 132px minmax(0, 1fr); }
-.support .xl-zh { display: flex; flex-wrap: wrap; }
-.support .xl-zh li:not(:last-child)::after { content: "、"; }
-.support .xl-zh li:last-child::after { content: "。"; }
-.support .xl-en li + li { margin-top: 5px; }
+.support ul { padding-inline-start: 1.1em; list-style: disc; }
+.support li::marker { color: var(--accent); }
+.support li + li { margin-top: 5px; }
 
 /* Selected papers */
 .show-all { font-size: 13px; gap: 7px; min-height: 32px; }
@@ -189,7 +188,6 @@ sup { font-size: .74em; line-height: 0; }
 .teaching li { padding-block: 14px; border-bottom: 1px solid var(--hairline); }
 .xl-timeline li { grid-template-columns: 96px minmax(0, 1fr); gap: 20px; }
 .xl-courses h4 { margin: 0; color: var(--accent); font-size: 14px; font-weight: 500; }
-.xl-role { color: var(--muted); font-size: 14px; font-weight: 400; white-space: nowrap; }
 .xl-class { color: var(--ink); font-size: 17px; font-weight: 500; }
 .xl-class + .xl-class { margin-top: 8px; }
 @media (min-width: 556px) {
@@ -261,9 +259,6 @@ sup { font-size: .74em; line-height: 0; }
   .activities { gap: 17px; }
   .activities section, [data-lang="en"] .activities section { display: block; }
   .activities h2 { margin-bottom: 6px; color: var(--ink); }
-  .support ul { padding-left: 1.1em; list-style: disc; }
-  .support .xl-zh { display: block; }
-  .support .xl-zh li::after { display: none; }
   .leaf-content h2, .leaf-content h2:lang(en) { font-size: 26px; }
   .paper-tabs { margin-top: 12px; gap: 13px; }
   .paper-tabs button { font-size: clamp(12px, 3.3vw, 14px); text-align: left; }
@@ -275,7 +270,6 @@ sup { font-size: .74em; line-height: 0; }
   .xl-timeline li { grid-template-columns: 69px minmax(0, 1fr); gap: 13px; }
   .xl-courses li { grid-template-columns: 1fr; gap: 5px; }
   .xl-class { font-size: 16px; }
-  .xl-role { font-size: 13.5px; }
 }
 @media (pointer: coarse) {
   .show-all, .links a { min-height: 44px; }
