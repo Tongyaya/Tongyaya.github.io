@@ -2,7 +2,7 @@
 layout: home
 view: research
 title: 研究成果
-title_en: Publications
+title_en: Research
 icon: fas fa-scroll
 permalink: /papers/
 order: 1
